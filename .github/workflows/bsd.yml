@@ -5,12 +5,12 @@ name: Test Code on BSD
 on:
   push:
     branches:
-      - '*'
+      - "*"
     tags-ignore:
-      - '*'
+      - "*"
   pull_request:
   schedule:
-    - cron: '12 23 11 * *'
+    - cron: "12 23 11 * *"
 env:
   AUTOMATED_TESTING: 1
 jobs:
@@ -21,10 +21,10 @@ jobs:
       matrix:
         os:
           - name: freebsd
-            version: '13.0'
+            version: "13.0"
             pkginstall: pkg install -y p5-ExtUtils-MakeMaker p5-Devel-CheckBin p5-Log-Dispatch p5-Test-Most p5-Test-NoWarnings p5-Test-Requires
           - name: openbsd
-            version: '7.1'
+            version: "7.1"
             pkginstall: pkg_add p5-Devel-CheckBin
 
     steps:

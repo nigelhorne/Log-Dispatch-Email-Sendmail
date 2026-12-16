@@ -38,5 +38,4 @@ before_install:
 install:
   - cpanm -iqn --skip-satisfied --installdeps --notest .
 
-script:
-  perl Makefile.PL && make && cover -test -report coveralls
+script: perl Makefile.PL && make && cover -test -report coveralls
